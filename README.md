@@ -1,13 +1,18 @@
-# Yapılacaklar Listesi
+# Python To-Do List
 
-Görev ekleme ve silme özellikli masaüstü ajanda.
+A small desktop task manager for adding and removing tasks, built with Python's standard Tkinter GUI library.
 
-## Kurulum ve Çalıştırma
-Bu proje Python'ın standart `tkinter` kütüphanesini kullanır, ek kurulum gerektirmez.
+## Requirements
+
+- Python 3
+- Tkinter
+
+## Run
 
 ```bash
 python 005_yapilacaklar_listesi.py
 ```
 
-## Lisans
-Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
+## License
+
+MIT. See [LICENSE](LICENSE).
